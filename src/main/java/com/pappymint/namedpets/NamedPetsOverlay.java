@@ -55,7 +55,7 @@ public class NamedPetsOverlay extends Overlay
 
             // Default config height to 0 if it isnt between 1 - 100
             int customHeightIncrease = pluginConfig.getCustomPosition() > 0 && pluginConfig.getCustomPosition() <= 100 ? pluginConfig.getCustomPosition() : 0;
-            Point petNameLocation = petActor.getCanvasTextLocation(graphics, storedPetName, petActor.getModelHeight() + customHeightIncrease);
+            Point petNameLocation = petActor.getCanvasTextLocation(graphics, storedPetName, petActor.getLogicalHeight() + customHeightIncrease);
 
             if (petNameLocation != null) {
                 // Set custom font size
